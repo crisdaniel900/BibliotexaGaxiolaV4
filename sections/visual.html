@@ -1,0 +1,47 @@
+<!-- visual.html: contenido de la pantalla 'Entrada de Datos' -->
+<div class="screen-header">
+    <h2> Entrada de Datos</h2>
+    <p>Complete el formulario y el comando para iniciar el análisis</p>
+</div>
+
+<div class="form-grid">
+    <div>
+        <div class="form-group">
+            <label for="nombre"> Nombre del Estudiante:</label>
+            <input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+        </div>
+        <div class="form-group">
+            <label for="carnet"> Carné Estudiantil (7 dígitos):</label>
+            <input type="text" id="carnet" placeholder="Ej: 2024001">
+        </div>
+        <div class="form-group">
+            <label for="titulo"> Título del Libro:</label>
+            <input type="text" id="titulo" placeholder="Ej: Algoritmos en C">
+        </div>
+    </div>
+    <div>
+        <div class="form-group">
+            <label for="autor"> Autor:</label>
+            <input type="text" id="autor" placeholder="Ej: Donald Knuth">
+        </div>
+        <div class="form-group">
+            <label for="dias"> Días de Préstamo:</label>
+            <select id="dias">
+                <option value="">Seleccione...</option>
+                <option value="7">7 días</option>
+                <option value="14">14 días</option>
+                <option value="21">21 días</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="comando"> Comando Natural:</label>
+            <textarea id="comando" placeholder="Ej: solicitar prestamo de algoritmos por 14 dias"></textarea>
+        </div>
+    </div>
+</div>
+
+<div style="display:flex; gap:12px; margin-top:12px;">
+    <button onclick="procesarSolicitud()"> Procesar y Analizar</button>
+    <button onclick="renderPrestamos(); showScreen(5);" style="background:#6c757d;">Ver registros</button>
+    <button onclick="exportPrestamosTxt();" style="background:#4caf50;">Exportar TXT</button>
+</div>

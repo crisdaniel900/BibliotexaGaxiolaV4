@@ -1,0 +1,78 @@
+<!-- reglas.html: contenido de la pantalla 'Reglas y Gramática' -->
+<div class="screen-header">
+    <h2> Reglas de Gramática y Tokens</h2>
+    <p>Especificación formal del analizador</p>
+</div>
+
+<div class="rules-grid">
+    <div class="rule-card">
+        <h3> Tokens Definidos</h3>
+        <div class="rule-item">
+            <strong>PALABRA_RESERVADA:</strong><br>
+            solicitar | prestamo | de | por | dias | libro | quiero | necesito
+        </div>
+        <div class="rule-item">
+            <strong>IDENTIFICADOR:</strong><br>
+            [a-záéíóúñ]+
+        </div>
+        <div class="rule-item">
+            <strong>NÚMERO:</strong><br>
+            [0-9]+
+        </div>
+        <div class="rule-item">
+            <strong>OPERADOR:</strong><br>
+            de | por
+        </div>
+    </div>
+    
+    <div class="rule-card">
+        <h3> Gramática BNF</h3>
+        <div class="grammar-rule">
+            <code>&lt;solicitud&gt;</code> ::= <code>&lt;accion&gt;</code> <code>&lt;objeto&gt;</code> <code>&lt;parametros&gt;</code> <code>&lt;duracion&gt;</code>
+        </div>
+        <div class="grammar-rule">
+            <code>&lt;accion&gt;</code> ::= SOLICITAR | QUIERO | NECESITO
+        </div>
+        <div class="grammar-rule">
+            <code>&lt;objeto&gt;</code> ::= PRESTAMO | LIBRO | LIBROS
+        </div>
+        <div class="grammar-rule">
+            <code>&lt;parametros&gt;</code> ::= DE <code>&lt;identificador&gt;</code>
+        </div>
+        <div class="grammar-rule">
+            <code>&lt;duracion&gt;</code> ::= POR <code>&lt;numero&gt;</code> DIAS
+        </div>
+    </div>
+    
+    <div class="rule-card">
+        <h3> Reglas Semánticas</h3>
+        <div class="rule-item">
+            <strong>nombre:</strong> Solo letras y espacios [a-záéíóú\s]+
+        </div>
+        <div class="rule-item">
+            <strong>carnet:</strong> Exactamente 7 dígitos [0-9]{7}
+        </div>
+        <div class="rule-item">
+            <strong>titulo:</strong> Mínimo 3 caracteres
+        </div>
+        <div class="rule-item">
+            <strong>dias:</strong> Solo valores {7, 14, 21}
+        </div>
+    </div>
+    
+    <div class="rule-card">
+        <h3> Prioridad de Análisis</h3>
+        <div class="rule-item">
+            1. Análisis Léxico → Tokenización
+        </div>
+        <div class="rule-item">
+            2. Análisis Sintáctico → Estructura
+        </div>
+        <div class="rule-item">
+            3. Análisis Semántico → Validación
+        </div>
+        <div class="rule-item">
+            4. Generación de Resultado
+        </div>
+    </div>
+</div>

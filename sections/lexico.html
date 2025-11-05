@@ -1,0 +1,28 @@
+<!-- lexico.html: contenido de la pantalla 'Análisis Léxico' -->
+<div class="screen-header">
+    <h2> Resultados del Análisis Léxico</h2>
+    <p>Tokens, lexemas y categorías extraídos del código fuente</p>
+</div>
+
+<!-- Reglas del Léxico -->
+<div class="rule-card" style="margin-bottom:20px;">
+    <h3>Reglas Léxicas</h3>
+    <div class="rule-item">
+        <strong>PALABRA_RESERVADA:</strong> solicitar | prestamo | de | por | dias | libro | quiero | necesito
+    </div>
+    <div class="rule-item">
+        <strong>IDENTIFICADOR:</strong> [a-záéíóúñ]+
+    </div>
+    <div class="rule-item">
+        <strong>NÚMERO:</strong> [0-9]+
+    </div>
+    <div class="rule-item">
+        <strong>OPERADOR:</strong> de | por
+    </div>
+</div>
+
+<div id="lexicoContent">
+    <p style="color: #999; text-align: center; padding: 40px;">
+        Procese una solicitud en la pantalla de entrada para ver los tokens generados...
+    </p>
+</div>

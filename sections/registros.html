@@ -1,0 +1,17 @@
+<!-- registros.html: pantalla para mostrar todos los registros de préstamos -->
+<div class="screen-header">
+    <h2> Registros de Préstamos</h2>
+    <p>Lista de todos los préstamos guardados localmente</p>
+</div>
+
+<div style="background:white; padding:16px; border-radius:8px;">
+    <div style="display:flex; gap:8px; margin-bottom:12px;">
+        <button onclick="renderPrestamos();">Actualizar</button>
+        <button onclick="exportPrestamosTxt();" style="background:#4caf50;">Exportar TXT</button>
+        <button onclick="localStorage.removeItem('prestamos'); renderPrestamos();" style="background:#e57373;">Borrar todos</button>
+    </div>
+
+    <div id="registrosContent">
+        <p style="color:#999; text-align:center;">Cargando registros...</p>
+    </div>
+</div>

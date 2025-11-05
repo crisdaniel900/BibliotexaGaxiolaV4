@@ -1,0 +1,54 @@
+<!-- sintactico.html: contenido de la pantalla 'Árbol Sintáctico' -->
+<div class="screen-header">
+    <h2> Árbol Sintáctico Generado</h2>
+    <p>Estructura jerárquica del código fuente según la gramática</p>
+</div>
+
+<!-- Reglas Sintácticas (Gramática BNF) -->
+<div class="rule-card" style="margin-bottom:20px;">
+    <h3>Reglas Sintácticas (BNF)</h3>
+    <div class="grammar-rule">
+        <code>&lt;solicitud&gt;</code> ::= <code>&lt;accion&gt;</code> <code>&lt;objeto&gt;</code> <code>&lt;parametros&gt;</code> <code>&lt;duracion&gt;</code>
+    </div>
+    <div class="grammar-rule">
+        <code>&lt;accion&gt;</code> ::= SOLICITAR | QUIERO | NECESITO
+    </div>
+    <div class="grammar-rule">
+        <code>&lt;objeto&gt;</code> ::= PRESTAMO | LIBRO | LIBROS
+    </div>
+    <div class="grammar-rule">
+        <code>&lt;parametros&gt;</code> ::= DE <code>&lt;identificador&gt;</code>
+    </div>
+    <div class="grammar-rule">
+        <code>&lt;duracion&gt;</code> ::= POR <code>&lt;numero&gt;</code> DIAS
+    </div>
+</div>
+
+<div class="legend">
+    <div class="legend-item">
+        <div class="legend-color" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+        <span><strong>Raíz:</strong> Solicitud</span>
+    </div>
+    <div class="legend-item">
+        <div class="legend-color" style="background: #4caf50;"></div>
+        <span><strong>Acción:</strong> Verbo</span>
+    </div>
+    <div class="legend-item">
+        <div class="legend-color" style="background: #2196f3;"></div>
+        <span><strong>Objeto:</strong> Sustantivo</span>
+    </div>
+    <div class="legend-item">
+        <div class="legend-color" style="background: #ff9800;"></div>
+        <span><strong>Parámetro:</strong> Identificador</span>
+    </div>
+    <div class="legend-item">
+        <div class="legend-color" style="background: #e91e63;"></div>
+        <span><strong>Cantidad:</strong> Número</span>
+    </div>
+</div>
+
+<div id="arbolContent">
+    <p style="color: #999; text-align: center; padding: 40px;">
+        Procese una solicitud para visualizar el árbol sintáctico...
+    </p>
+</div>
